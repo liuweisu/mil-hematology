@@ -1,0 +1,20 @@
+# Settings behind the numbers in the README.
+# A positive sample is 2% abnormal cells: rare enough that averaging over all cells
+# loses the signal, which is the case MIL exists for.
+data:
+  n_bags: 600
+  bag_size: 200
+  bag_size_jitter: 0.3
+  prevalence: 0.02
+  separation: 1.0
+  noise: 0.35
+  positive_fraction: 0.5
+  batch_shift: 0.15
+
+train:
+  epochs: 40
+  batch_size: 16
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 8
+  device: auto

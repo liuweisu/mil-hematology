@@ -1,0 +1,14 @@
+# A harder setting: fewer samples, rarer abnormal cells, more instrument drift.
+data:
+  n_bags: 400
+  bag_size: 300
+  prevalence: 0.01
+  separation: 0.8
+  noise: 0.45
+  batch_shift: 0.3
+
+train:
+  epochs: 60
+  batch_size: 8
+  lr: 0.0008
+  patience: 12
